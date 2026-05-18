@@ -1,0 +1,7 @@
+@media (max-width: 767.98px) {
+    /* HEADER START */
+     #header{
+        display: none;
+    }
+    /* HEADER END */
+}
